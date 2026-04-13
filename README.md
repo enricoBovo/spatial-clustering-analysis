@@ -69,7 +69,6 @@ All methods are evaluated using the **Rand index**, which measures agreement bet
 
 ### True cluster and SMR
 
-| True cluster | SMR |
 |:---:|:---:|
 | ![True cluster](results/true_cluster.png) | ![SMR](results/SMR.png) |
 
